@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/Style.css">
+  <title>WANDERMUSIC</title>
+</head>
+<body>
+  <div class="main">
+    <div class="navbar">
+      <div class="icon"></div>
+      <h2 class="logo">Wander Music</h2>
+      <div class="menu">
+        <ul>
+          <li><a href="#">HOME</a></li>
+          <li><a href="#">ABOUT</a></li>
+          <li><a href="#">SERVICE</a></li>
+          <li><a href="#">DESIGN</a></li>
+          <li><a href="#">CONTACT</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="hero">
+      <div class="hero-content">
+        <p class="hero-eyebrow">SOUNDSCAPES &amp; JOURNEYS</p>
+        <h1 class="hero-title">Explore the Wonders<br>of Music &amp; the World</h1>
+        <p class="hero-subtitle">Curated rhythms, ambient horizons, and melodies inspired by distant places.</p>
+      </div>
+
+      <!-- 15-Country Game-Style Destination Picker -->
+      <div class="destination-picker">
+        <div class="picker-track" id="pickerTrack">
+          <a href="Japan.html" target="_self" class="country-card active">
+            <img src="../image/japan.avif" alt="Japan">
+            <div class="card-info">
+              <span class="card-num">01</span>
+              <h3>Japan</h3>
+            </div>
+          </a>
+
+          <a href="Switzerland.html" target="_self" class="country-card">
+            <img src="../image/Swit.avif" alt="Switzerland">
+            <div class="card-info">
+              <span class="card-num">02</span>
+              <h3>Switzerland</h3>
+            </div>
+          </a>
+
+          <a href="Italy.html" target="_self" class="country-card">
+            <img src="../image/italy.avif" alt="Italy">
+            <div class="card-info">
+              <span class="card-num">03</span>
+              <h3>Italy</h3>
+            </div>
+          </a>
+
+          <a href="France.html" target="_self" class="country-card">
+            <img src="../image/Frenchkiss.avif" alt="France">
+            <div class="card-info">
+              <span class="card-num">04</span>
+              <h3>France</h3>
+            </div>
+          </a>
+
+          <a href="SouthKorea.html" target="_self" class="country-card">
+            <img src="../image/korea.jpg" alt="South Korea">
+            <div class="card-info">
+              <span class="card-num">05</span>
+              <h3>South Korea</h3>
+            </div>
+          </a>
+
+          <a href="NewZealand.html" target="_self" class="country-card">
+            <img src="../image/new.avif" alt="New Zealand">
+            <div class="card-info">
+              <span class="card-num">06</span>
+              <h3>New Zealand</h3>
+            </div>
+          </a>
+
+          <a href="Norway.html" target="_self" class="country-card">
+            <img src="../image/nor.avif" alt="Norway">
+            <div class="card-info">
+              <span class="card-num">07</span>
+              <h3>Norway</h3>
+            </div>
+          </a>
+
+          <a href="Greece.html" target="_self" class="country-card">
+            <img src="../image/greece.avif" alt="Greece">
+            <div class="card-info">
+              <span class="card-num">08</span>
+              <h3>Greece</h3>
+            </div>
+          </a>
+
+          <a href="Thailand.html" target="_self" class="country-card">
+            <img src="../image/Tha.avif" alt="Thailand">
+            <div class="card-info">
+              <span class="card-num">09</span>
+              <h3>Thailand</h3>
+            </div>
+          </a>
+
+          <a href="Philippines.html" target="_self" class="country-card">
+            <img src="../image/Phil.avif" alt="Philippines">
+            <div class="card-info">
+              <span class="card-num">10</span>
+              <h3>Philippines</h3>
+            </div>
+          </a>
+
+          <a href="Indonesia.html" target="_self" class="country-card">
+            <img src="../image/indone.avif" alt="Indonesia">
+            <div class="card-info">
+              <span class="card-num">11</span>
+              <h3>Indonesia</h3>
+            </div>
+          </a>
+
+          <a href="Spain.html" target="_self" class="country-card">
+            <img src="../image/Spain.avif" alt="Spain">
+            <div class="card-info">
+              <span class="card-num">12</span>
+              <h3>Spain</h3>
+            </div>
+          </a>
+
+          <a href="China.html" target="_self" class="country-card">
+            <img src="../image/China.avif" alt="China">
+            <div class="card-info">
+              <span class="card-num">13</span>
+              <h3>China</h3>
+            </div>
+          </a>
+
+          <a href="Canada.html" target="_self" class="country-card">
+            <img src="../image/Canada.avif" alt="Canada">
+            <div class="card-info">
+              <span class="card-num">14</span>
+              <h3>Canada</h3>
+            </div>
+          </a>
+
+          <a href="Australia.html" target="_self" class="country-card">
+            <img src="../image/Australia.avif" alt="Australia">
+            <div class="card-info">
+              <span class="card-num">15</span>
+              <h3>Australia</h3>
+            </div>
+          </a>
+        </div>
+
+        <div class="picker-controls">
+          <div class="picker-arrows">
+            <button type="button" id="prevBtn" aria-label="Previous">&#8592;</button>
+            <button type="button" id="nextBtn" aria-label="Next">&#8594;</button>
+          </div>
+          <div class="picker-bar">
+            <div class="picker-progress" id="pickerProgress"></div>
+          </div>
+          <div class="picker-counter">
+            <strong id="currentSlide">01</strong> <span>/ 15</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+<script>
+    const track = document.getElementById('pickerTrack');
+    const cards = Array.from(track.querySelectorAll('.country-card'));
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    const currentSlide = document.getElementById('currentSlide');
+    const pickerProgress = document.getElementById('pickerProgress');
+
+    let currentIndex = 0;
+
+    function setActiveCard(index, shouldScroll = true) {
+      // Clamp between 0 (01) and 14 (15)
+      currentIndex = Math.max(0, Math.min(cards.length - 1, index));
+
+      cards.forEach((card, i) => {
+        card.classList.toggle('active', i === currentIndex);
+      });
+
+      const num = String(currentIndex + 1).padStart(2, '0');
+      currentSlide.textContent = num;
+      pickerProgress.style.width = `${((currentIndex + 1) / cards.length) * 100}%`;
+
+      if (shouldScroll) {
+        cards[currentIndex].scrollIntoView({
+          behavior: 'smooth',
+          block: 'nearest',
+          inline: 'center'
+        });
+      }
+    }
+
+    
+    prevBtn.addEventListener('click', () => {
+      setActiveCard(currentIndex - 1);
+    });
+
+    nextBtn.addEventListener('click', () => {
+      setActiveCard(currentIndex + 1);
+    });
+
+    // Hovering a card highlights and selects it immediately
+    cards.forEach((card, index) => {
+      card.addEventListener('mouseenter', () => {
+        setActiveCard(index, false);
+      });
+    });
+
+ 
+    let wheelLock = false;
+    track.addEventListener('wheel', (e) => {
+      if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+        e.preventDefault();
+        if (wheelLock) return;
+        wheelLock = true;
+        const direction = e.deltaY > 0 ? 1 : -1;
+        setActiveCard(currentIndex + direction);
+        setTimeout(() => { wheelLock = false; }, 160);
+      }
+    }, { passive: false });
+
+    
+    setActiveCard(0, false);
+  </script>
+</body>
+</html>
